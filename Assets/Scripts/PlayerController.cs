@@ -4,35 +4,13 @@ using UnityEngine;
 
 public class PlayerController : MonoBehaviour {
     //Declare variables
-    public float speed;
-    private bool isMoving;
-    private Vector2 input;
+    public float speed = 5;
+    public Rigidbody2D rb;
 
-    private void Update(){
-        if (!isMoving) {
-            input.x = Input.GetAxisRaw("Horizontal"); //left, right
-            input.y = Input.GetAxisRaw("Vertical"); //up, down
-
-            if (input != Vector2.zero)
-            {
-                var targetPos = transform.position; //new variable that stores a position
-                targetPos.x += input.x;
-                targetPos.y += input.y;
-
-                StartCoroutine(Move(targetPos));
-            }
-        }
-    }
-
-    IEnumerator Move(Vector3 targetPos)
+    void Update()
     {
-        isMoving = true;
-
-        while ((targetPos - transform.position).sqrMagnitude > Mathf.Epsilon) { //while there's any movement at all
-            targetPos = Vector3.MoveTowards(transform.position, targetPos, speed * Time.deltaTime);
-            yield return null;
-        }
-        transform.position = targetPos;
-        isMoving = false;
-    }
+        float horizontal = Input.GetAxis("Horizontal"); //right button returns +1, left button returns -1, neither returns 0
+        float vertical = Input.GetAxis("Vertical"); //up button returns +1, down button returns -1, neither returns 0
+        rb.linearVelocity = new Vector2(horizontal, vertical); //sets the velocity for that tick to the 2 values found above
+    }   
 }
