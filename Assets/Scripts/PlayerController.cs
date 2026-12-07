@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 
@@ -15,6 +16,11 @@ public class PlayerController : MonoBehaviour {
     {
         float horizontal = Input.GetAxisRaw("Horizontal"); //right button returns +1, left button returns -1, neither returns 0
         float vertical = Input.GetAxisRaw("Vertical"); //up button returns +1, down button returns -1, neither returns 0
+
+        if (Mathf.Abs(horizontal) == 1 && Mathf.Abs(vertical) ==1) {
+            horizontal *= 0.71f;
+            vertical *= 0.71f;
+        }
 
         animator.SetFloat("horizontal", Mathf.Abs(horizontal));
         animator.SetFloat("vertical", vertical);
