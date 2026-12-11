@@ -878,7 +878,7 @@ TextureImporter:
       name: fox_18
       rect:
         serializedVersion: 2
-        x: 0
+        x: 32
         y: 459
         width: 16
         height: 17
@@ -900,7 +900,7 @@ TextureImporter:
       name: fox_19
       rect:
         serializedVersion: 2
-        x: 16
+        x: 48
         y: 459
         width: 16
         height: 17
@@ -922,8 +922,8 @@ TextureImporter:
       name: fox_20
       rect:
         serializedVersion: 2
-        x: 32
-        y: 459
+        x: 0
+        y: 442
         width: 16
         height: 17
       alignment: 0
@@ -944,8 +944,8 @@ TextureImporter:
       name: fox_21
       rect:
         serializedVersion: 2
-        x: 48
-        y: 459
+        x: 16
+        y: 442
         width: 16
         height: 17
       alignment: 0
@@ -967,7 +967,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 442
+        y: 425
         width: 16
         height: 17
       alignment: 0
@@ -989,7 +989,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 16
-        y: 442
+        y: 425
         width: 16
         height: 17
       alignment: 0
@@ -1011,7 +1011,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 442
+        y: 425
         width: 16
         height: 17
       alignment: 0
@@ -1033,7 +1033,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 48
-        y: 442
+        y: 425
         width: 16
         height: 17
       alignment: 0
@@ -1055,7 +1055,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 425
+        y: 408
         width: 16
         height: 17
       alignment: 0
@@ -1077,7 +1077,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 16
-        y: 425
+        y: 408
         width: 16
         height: 17
       alignment: 0
@@ -1099,7 +1099,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 425
+        y: 408
         width: 16
         height: 17
       alignment: 0
@@ -1121,7 +1121,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 48
-        y: 425
+        y: 408
         width: 16
         height: 17
       alignment: 0
@@ -1143,7 +1143,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 408
+        y: 391
         width: 16
         height: 17
       alignment: 0
@@ -1165,7 +1165,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 16
-        y: 408
+        y: 391
         width: 16
         height: 17
       alignment: 0
@@ -1187,7 +1187,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 408
+        y: 391
         width: 16
         height: 17
       alignment: 0
@@ -1209,7 +1209,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 48
-        y: 408
+        y: 391
         width: 16
         height: 17
       alignment: 0
@@ -1231,7 +1231,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 391
+        y: 374
         width: 16
         height: 17
       alignment: 0
@@ -1253,7 +1253,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 16
-        y: 391
+        y: 374
         width: 16
         height: 17
       alignment: 0
@@ -1275,7 +1275,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 391
+        y: 374
         width: 16
         height: 17
       alignment: 0
@@ -1297,7 +1297,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 48
-        y: 391
+        y: 374
         width: 16
         height: 17
       alignment: 0
@@ -1319,7 +1319,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 374
+        y: 357
         width: 16
         height: 17
       alignment: 0
@@ -1341,7 +1341,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 16
-        y: 374
+        y: 357
         width: 16
         height: 17
       alignment: 0
@@ -1363,7 +1363,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 374
+        y: 357
         width: 16
         height: 17
       alignment: 0
@@ -1385,7 +1385,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 48
-        y: 374
+        y: 357
         width: 16
         height: 17
       alignment: 0
@@ -1407,7 +1407,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 357
+        y: 340
         width: 16
         height: 17
       alignment: 0
@@ -1429,7 +1429,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 16
-        y: 357
+        y: 340
         width: 16
         height: 17
       alignment: 0
@@ -1451,7 +1451,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 357
+        y: 340
         width: 16
         height: 17
       alignment: 0
@@ -1473,7 +1473,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 48
-        y: 357
+        y: 340
         width: 16
         height: 17
       alignment: 0
@@ -1495,7 +1495,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 340
+        y: 323
         width: 16
         height: 17
       alignment: 0
@@ -1517,7 +1517,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 16
-        y: 340
+        y: 323
         width: 16
         height: 17
       alignment: 0
@@ -1539,7 +1539,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 340
+        y: 323
         width: 16
         height: 17
       alignment: 0
@@ -1561,7 +1561,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 48
-        y: 340
+        y: 323
         width: 16
         height: 17
       alignment: 0
@@ -1582,7 +1582,7 @@ TextureImporter:
       name: fox_52
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 323
         width: 16
         height: 17
@@ -1604,7 +1604,7 @@ TextureImporter:
       name: fox_53
       rect:
         serializedVersion: 2
-        x: 16
+        x: 80
         y: 323
         width: 16
         height: 17
@@ -1626,8 +1626,8 @@ TextureImporter:
       name: fox_54
       rect:
         serializedVersion: 2
-        x: 32
-        y: 323
+        x: 0
+        y: 306
         width: 16
         height: 17
       alignment: 0
@@ -1648,8 +1648,8 @@ TextureImporter:
       name: fox_55
       rect:
         serializedVersion: 2
-        x: 48
-        y: 323
+        x: 16
+        y: 306
         width: 16
         height: 17
       alignment: 0
@@ -1670,8 +1670,8 @@ TextureImporter:
       name: fox_56
       rect:
         serializedVersion: 2
-        x: 64
-        y: 323
+        x: 32
+        y: 306
         width: 16
         height: 17
       alignment: 0
@@ -1692,8 +1692,8 @@ TextureImporter:
       name: fox_57
       rect:
         serializedVersion: 2
-        x: 80
-        y: 323
+        x: 48
+        y: 306
         width: 16
         height: 17
       alignment: 0
@@ -1714,7 +1714,7 @@ TextureImporter:
       name: fox_58
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 306
         width: 16
         height: 17
@@ -1736,7 +1736,7 @@ TextureImporter:
       name: fox_59
       rect:
         serializedVersion: 2
-        x: 16
+        x: 80
         y: 306
         width: 16
         height: 17
@@ -1758,8 +1758,8 @@ TextureImporter:
       name: fox_60
       rect:
         serializedVersion: 2
-        x: 32
-        y: 306
+        x: 0
+        y: 289
         width: 16
         height: 17
       alignment: 0
@@ -1780,8 +1780,8 @@ TextureImporter:
       name: fox_61
       rect:
         serializedVersion: 2
-        x: 48
-        y: 306
+        x: 16
+        y: 289
         width: 16
         height: 17
       alignment: 0
@@ -1802,8 +1802,8 @@ TextureImporter:
       name: fox_62
       rect:
         serializedVersion: 2
-        x: 64
-        y: 306
+        x: 32
+        y: 289
         width: 16
         height: 17
       alignment: 0
@@ -1824,8 +1824,8 @@ TextureImporter:
       name: fox_63
       rect:
         serializedVersion: 2
-        x: 80
-        y: 306
+        x: 48
+        y: 289
         width: 16
         height: 17
       alignment: 0
@@ -1846,7 +1846,7 @@ TextureImporter:
       name: fox_64
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 289
         width: 16
         height: 17
@@ -1868,7 +1868,7 @@ TextureImporter:
       name: fox_65
       rect:
         serializedVersion: 2
-        x: 16
+        x: 80
         y: 289
         width: 16
         height: 17
@@ -1890,8 +1890,8 @@ TextureImporter:
       name: fox_66
       rect:
         serializedVersion: 2
-        x: 32
-        y: 289
+        x: 0
+        y: 272
         width: 16
         height: 17
       alignment: 0
@@ -1912,8 +1912,8 @@ TextureImporter:
       name: fox_67
       rect:
         serializedVersion: 2
-        x: 48
-        y: 289
+        x: 16
+        y: 272
         width: 16
         height: 17
       alignment: 0
@@ -1934,8 +1934,8 @@ TextureImporter:
       name: fox_68
       rect:
         serializedVersion: 2
-        x: 64
-        y: 289
+        x: 32
+        y: 272
         width: 16
         height: 17
       alignment: 0
@@ -1956,8 +1956,8 @@ TextureImporter:
       name: fox_69
       rect:
         serializedVersion: 2
-        x: 80
-        y: 289
+        x: 48
+        y: 272
         width: 16
         height: 17
       alignment: 0
@@ -1978,7 +1978,7 @@ TextureImporter:
       name: fox_70
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 272
         width: 16
         height: 17
@@ -2000,7 +2000,7 @@ TextureImporter:
       name: fox_71
       rect:
         serializedVersion: 2
-        x: 16
+        x: 80
         y: 272
         width: 16
         height: 17
@@ -2022,8 +2022,8 @@ TextureImporter:
       name: fox_72
       rect:
         serializedVersion: 2
-        x: 32
-        y: 272
+        x: 0
+        y: 255
         width: 16
         height: 17
       alignment: 0
@@ -2044,8 +2044,8 @@ TextureImporter:
       name: fox_73
       rect:
         serializedVersion: 2
-        x: 48
-        y: 272
+        x: 16
+        y: 255
         width: 16
         height: 17
       alignment: 0
@@ -2066,8 +2066,8 @@ TextureImporter:
       name: fox_74
       rect:
         serializedVersion: 2
-        x: 64
-        y: 272
+        x: 32
+        y: 255
         width: 16
         height: 17
       alignment: 0
@@ -2088,8 +2088,8 @@ TextureImporter:
       name: fox_75
       rect:
         serializedVersion: 2
-        x: 80
-        y: 272
+        x: 48
+        y: 255
         width: 16
         height: 17
       alignment: 0
@@ -2110,7 +2110,7 @@ TextureImporter:
       name: fox_76
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 255
         width: 16
         height: 17
@@ -2132,7 +2132,7 @@ TextureImporter:
       name: fox_77
       rect:
         serializedVersion: 2
-        x: 16
+        x: 80
         y: 255
         width: 16
         height: 17
@@ -2154,8 +2154,8 @@ TextureImporter:
       name: fox_78
       rect:
         serializedVersion: 2
-        x: 32
-        y: 255
+        x: 0
+        y: 238
         width: 16
         height: 17
       alignment: 0
@@ -2176,8 +2176,8 @@ TextureImporter:
       name: fox_79
       rect:
         serializedVersion: 2
-        x: 48
-        y: 255
+        x: 16
+        y: 238
         width: 16
         height: 17
       alignment: 0
@@ -2198,8 +2198,8 @@ TextureImporter:
       name: fox_80
       rect:
         serializedVersion: 2
-        x: 64
-        y: 255
+        x: 32
+        y: 238
         width: 16
         height: 17
       alignment: 0
@@ -2220,8 +2220,8 @@ TextureImporter:
       name: fox_81
       rect:
         serializedVersion: 2
-        x: 80
-        y: 255
+        x: 48
+        y: 238
         width: 16
         height: 17
       alignment: 0
@@ -2243,7 +2243,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 238
+        y: 221
         width: 16
         height: 17
       alignment: 0
@@ -2265,7 +2265,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 16
-        y: 238
+        y: 221
         width: 16
         height: 17
       alignment: 0
@@ -2287,7 +2287,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 238
+        y: 221
         width: 16
         height: 17
       alignment: 0
@@ -2309,7 +2309,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 48
-        y: 238
+        y: 221
         width: 16
         height: 17
       alignment: 0
@@ -2331,7 +2331,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 221
+        y: 204
         width: 16
         height: 17
       alignment: 0
@@ -2353,7 +2353,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 16
-        y: 221
+        y: 204
         width: 16
         height: 17
       alignment: 0
@@ -2375,7 +2375,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 221
+        y: 204
         width: 16
         height: 17
       alignment: 0
@@ -2397,7 +2397,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 48
-        y: 221
+        y: 204
         width: 16
         height: 17
       alignment: 0
@@ -2419,7 +2419,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 204
+        y: 187
         width: 16
         height: 17
       alignment: 0
@@ -2441,7 +2441,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 16
-        y: 204
+        y: 187
         width: 16
         height: 17
       alignment: 0
@@ -2463,7 +2463,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 204
+        y: 187
         width: 16
         height: 17
       alignment: 0
@@ -2485,7 +2485,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 48
-        y: 204
+        y: 187
         width: 16
         height: 17
       alignment: 0
@@ -2507,7 +2507,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 187
+        y: 170
         width: 16
         height: 17
       alignment: 0
@@ -2529,7 +2529,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 16
-        y: 187
+        y: 170
         width: 16
         height: 17
       alignment: 0
@@ -2551,7 +2551,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 187
+        y: 170
         width: 16
         height: 17
       alignment: 0
@@ -2573,7 +2573,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 48
-        y: 187
+        y: 170
         width: 16
         height: 17
       alignment: 0
@@ -2595,7 +2595,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 170
+        y: 153
         width: 16
         height: 17
       alignment: 0
@@ -2617,7 +2617,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 16
-        y: 170
+        y: 153
         width: 16
         height: 17
       alignment: 0
@@ -2639,7 +2639,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 170
+        y: 153
         width: 16
         height: 17
       alignment: 0
@@ -2661,7 +2661,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 48
-        y: 170
+        y: 153
         width: 16
         height: 17
       alignment: 0
@@ -2682,7 +2682,7 @@ TextureImporter:
       name: fox_102
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 153
         width: 16
         height: 17
@@ -2704,8 +2704,8 @@ TextureImporter:
       name: fox_103
       rect:
         serializedVersion: 2
-        x: 16
-        y: 153
+        x: 0
+        y: 136
         width: 16
         height: 17
       alignment: 0
@@ -2726,8 +2726,8 @@ TextureImporter:
       name: fox_104
       rect:
         serializedVersion: 2
-        x: 32
-        y: 153
+        x: 16
+        y: 136
         width: 16
         height: 17
       alignment: 0
@@ -2748,8 +2748,8 @@ TextureImporter:
       name: fox_105
       rect:
         serializedVersion: 2
-        x: 48
-        y: 153
+        x: 32
+        y: 136
         width: 16
         height: 17
       alignment: 0
@@ -2770,8 +2770,8 @@ TextureImporter:
       name: fox_106
       rect:
         serializedVersion: 2
-        x: 64
-        y: 153
+        x: 48
+        y: 136
         width: 16
         height: 17
       alignment: 0
@@ -2792,7 +2792,7 @@ TextureImporter:
       name: fox_107
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 136
         width: 16
         height: 17
@@ -2814,8 +2814,8 @@ TextureImporter:
       name: fox_108
       rect:
         serializedVersion: 2
-        x: 16
-        y: 136
+        x: 0
+        y: 119
         width: 16
         height: 17
       alignment: 0
@@ -2836,8 +2836,8 @@ TextureImporter:
       name: fox_109
       rect:
         serializedVersion: 2
-        x: 32
-        y: 136
+        x: 16
+        y: 119
         width: 16
         height: 17
       alignment: 0
@@ -2858,8 +2858,8 @@ TextureImporter:
       name: fox_110
       rect:
         serializedVersion: 2
-        x: 48
-        y: 136
+        x: 32
+        y: 119
         width: 16
         height: 17
       alignment: 0
@@ -2880,8 +2880,8 @@ TextureImporter:
       name: fox_111
       rect:
         serializedVersion: 2
-        x: 64
-        y: 136
+        x: 48
+        y: 119
         width: 16
         height: 17
       alignment: 0
@@ -2902,7 +2902,7 @@ TextureImporter:
       name: fox_112
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 119
         width: 16
         height: 17
@@ -2924,8 +2924,8 @@ TextureImporter:
       name: fox_113
       rect:
         serializedVersion: 2
-        x: 16
-        y: 119
+        x: 0
+        y: 102
         width: 16
         height: 17
       alignment: 0
@@ -2946,8 +2946,8 @@ TextureImporter:
       name: fox_114
       rect:
         serializedVersion: 2
-        x: 32
-        y: 119
+        x: 16
+        y: 102
         width: 16
         height: 17
       alignment: 0
@@ -2968,8 +2968,8 @@ TextureImporter:
       name: fox_115
       rect:
         serializedVersion: 2
-        x: 48
-        y: 119
+        x: 32
+        y: 102
         width: 16
         height: 17
       alignment: 0
@@ -2990,8 +2990,8 @@ TextureImporter:
       name: fox_116
       rect:
         serializedVersion: 2
-        x: 64
-        y: 119
+        x: 48
+        y: 102
         width: 16
         height: 17
       alignment: 0
@@ -3012,7 +3012,7 @@ TextureImporter:
       name: fox_117
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 102
         width: 16
         height: 17
@@ -3034,8 +3034,8 @@ TextureImporter:
       name: fox_118
       rect:
         serializedVersion: 2
-        x: 16
-        y: 102
+        x: 0
+        y: 85
         width: 16
         height: 17
       alignment: 0
@@ -3056,8 +3056,8 @@ TextureImporter:
       name: fox_119
       rect:
         serializedVersion: 2
-        x: 32
-        y: 102
+        x: 16
+        y: 85
         width: 16
         height: 17
       alignment: 0
@@ -3078,8 +3078,8 @@ TextureImporter:
       name: fox_120
       rect:
         serializedVersion: 2
-        x: 48
-        y: 102
+        x: 32
+        y: 85
         width: 16
         height: 17
       alignment: 0
@@ -3100,8 +3100,8 @@ TextureImporter:
       name: fox_121
       rect:
         serializedVersion: 2
-        x: 64
-        y: 102
+        x: 48
+        y: 85
         width: 16
         height: 17
       alignment: 0
@@ -3122,7 +3122,7 @@ TextureImporter:
       name: fox_122
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 85
         width: 16
         height: 17
@@ -3144,8 +3144,8 @@ TextureImporter:
       name: fox_123
       rect:
         serializedVersion: 2
-        x: 16
-        y: 85
+        x: 0
+        y: 68
         width: 16
         height: 17
       alignment: 0
@@ -3166,8 +3166,8 @@ TextureImporter:
       name: fox_124
       rect:
         serializedVersion: 2
-        x: 32
-        y: 85
+        x: 16
+        y: 68
         width: 16
         height: 17
       alignment: 0
@@ -3188,8 +3188,8 @@ TextureImporter:
       name: fox_125
       rect:
         serializedVersion: 2
-        x: 48
-        y: 85
+        x: 32
+        y: 68
         width: 16
         height: 17
       alignment: 0
@@ -3210,8 +3210,8 @@ TextureImporter:
       name: fox_126
       rect:
         serializedVersion: 2
-        x: 64
-        y: 85
+        x: 48
+        y: 68
         width: 16
         height: 17
       alignment: 0
@@ -3232,7 +3232,7 @@ TextureImporter:
       name: fox_127
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 68
         width: 16
         height: 17
@@ -3254,7 +3254,7 @@ TextureImporter:
       name: fox_128
       rect:
         serializedVersion: 2
-        x: 16
+        x: 80
         y: 68
         width: 16
         height: 17
@@ -3276,8 +3276,8 @@ TextureImporter:
       name: fox_129
       rect:
         serializedVersion: 2
-        x: 32
-        y: 68
+        x: 0
+        y: 51
         width: 16
         height: 17
       alignment: 0
@@ -3298,8 +3298,8 @@ TextureImporter:
       name: fox_130
       rect:
         serializedVersion: 2
-        x: 48
-        y: 68
+        x: 16
+        y: 51
         width: 16
         height: 17
       alignment: 0
@@ -3320,8 +3320,8 @@ TextureImporter:
       name: fox_131
       rect:
         serializedVersion: 2
-        x: 64
-        y: 68
+        x: 32
+        y: 51
         width: 16
         height: 17
       alignment: 0
@@ -3342,8 +3342,8 @@ TextureImporter:
       name: fox_132
       rect:
         serializedVersion: 2
-        x: 80
-        y: 68
+        x: 48
+        y: 51
         width: 16
         height: 17
       alignment: 0
@@ -3364,7 +3364,7 @@ TextureImporter:
       name: fox_133
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 51
         width: 16
         height: 17
@@ -3386,7 +3386,7 @@ TextureImporter:
       name: fox_134
       rect:
         serializedVersion: 2
-        x: 16
+        x: 80
         y: 51
         width: 16
         height: 17
@@ -3408,8 +3408,8 @@ TextureImporter:
       name: fox_135
       rect:
         serializedVersion: 2
-        x: 32
-        y: 51
+        x: 0
+        y: 34
         width: 16
         height: 17
       alignment: 0
@@ -3430,8 +3430,8 @@ TextureImporter:
       name: fox_136
       rect:
         serializedVersion: 2
-        x: 48
-        y: 51
+        x: 16
+        y: 34
         width: 16
         height: 17
       alignment: 0
@@ -3452,8 +3452,8 @@ TextureImporter:
       name: fox_137
       rect:
         serializedVersion: 2
-        x: 64
-        y: 51
+        x: 32
+        y: 34
         width: 16
         height: 17
       alignment: 0
@@ -3474,8 +3474,8 @@ TextureImporter:
       name: fox_138
       rect:
         serializedVersion: 2
-        x: 80
-        y: 51
+        x: 48
+        y: 34
         width: 16
         height: 17
       alignment: 0
@@ -3496,7 +3496,7 @@ TextureImporter:
       name: fox_139
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 34
         width: 16
         height: 17
@@ -3518,7 +3518,7 @@ TextureImporter:
       name: fox_140
       rect:
         serializedVersion: 2
-        x: 16
+        x: 80
         y: 34
         width: 16
         height: 17
@@ -3540,8 +3540,8 @@ TextureImporter:
       name: fox_141
       rect:
         serializedVersion: 2
-        x: 32
-        y: 34
+        x: 0
+        y: 17
         width: 16
         height: 17
       alignment: 0
@@ -3562,8 +3562,8 @@ TextureImporter:
       name: fox_142
       rect:
         serializedVersion: 2
-        x: 48
-        y: 34
+        x: 16
+        y: 17
         width: 16
         height: 17
       alignment: 0
@@ -3584,8 +3584,8 @@ TextureImporter:
       name: fox_143
       rect:
         serializedVersion: 2
-        x: 64
-        y: 34
+        x: 32
+        y: 17
         width: 16
         height: 17
       alignment: 0
@@ -3606,8 +3606,8 @@ TextureImporter:
       name: fox_144
       rect:
         serializedVersion: 2
-        x: 80
-        y: 34
+        x: 48
+        y: 17
         width: 16
         height: 17
       alignment: 0
@@ -3628,7 +3628,7 @@ TextureImporter:
       name: fox_145
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 17
         width: 16
         height: 17
@@ -3650,7 +3650,7 @@ TextureImporter:
       name: fox_146
       rect:
         serializedVersion: 2
-        x: 16
+        x: 80
         y: 17
         width: 16
         height: 17
@@ -3672,8 +3672,8 @@ TextureImporter:
       name: fox_147
       rect:
         serializedVersion: 2
-        x: 32
-        y: 17
+        x: 0
+        y: 0
         width: 16
         height: 17
       alignment: 0
@@ -3694,8 +3694,8 @@ TextureImporter:
       name: fox_148
       rect:
         serializedVersion: 2
-        x: 48
-        y: 17
+        x: 16
+        y: 0
         width: 16
         height: 17
       alignment: 0
@@ -3716,8 +3716,8 @@ TextureImporter:
       name: fox_149
       rect:
         serializedVersion: 2
-        x: 64
-        y: 17
+        x: 32
+        y: 0
         width: 16
         height: 17
       alignment: 0
@@ -3738,8 +3738,8 @@ TextureImporter:
       name: fox_150
       rect:
         serializedVersion: 2
-        x: 80
-        y: 17
+        x: 48
+        y: 0
         width: 16
         height: 17
       alignment: 0
@@ -3760,7 +3760,7 @@ TextureImporter:
       name: fox_151
       rect:
         serializedVersion: 2
-        x: 0
+        x: 64
         y: 0
         width: 16
         height: 17
@@ -3782,7 +3782,7 @@ TextureImporter:
       name: fox_152
       rect:
         serializedVersion: 2
-        x: 16
+        x: 80
         y: 0
         width: 16
         height: 17
@@ -3801,11 +3801,55 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fox_153
+      name: fox_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 459
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32c74eab30e1c274bb69b35f3914f8ec
+      internalID: 6186286740425068508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_17
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 459
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f27c2c3a51e89a8409409037480ea10e
+      internalID: 6590537597914649142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fox_22
       rect:
         serializedVersion: 2
         x: 32
-        y: 0
+        y: 442
         width: 16
         height: 17
       alignment: 0
@@ -3816,18 +3860,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1f6a723a853f262499d052e00f99267b
-      internalID: 1269553832
+      spriteID: d5622eed510655147afbdec9330c566d
+      internalID: -6927735187670477040
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fox_154
+      name: fox_23
       rect:
         serializedVersion: 2
         x: 48
-        y: 0
+        y: 442
         width: 16
         height: 17
       alignment: 0
@@ -3838,52 +3882,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ab0cbbfd2330cc0468ace7e86aa0db91
-      internalID: -774809176
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fox_155
-      rect:
-        serializedVersion: 2
-        x: 64
-        y: 0
-        width: 16
-        height: 17
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6e6a4baddd47ee848a211621e6ee5b8b
-      internalID: 53213981
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fox_156
-      rect:
-        serializedVersion: 2
-        x: 80
-        y: 0
-        width: 16
-        height: 17
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 5232f47c32a201c4b9959a13e32ec55d
-      internalID: 1711155827
+      spriteID: 08aa3f4b53ac25943a474f4bdea19a41
+      internalID: 4084062304005393799
       vertices: []
       indices: 
       edges: []
@@ -3965,10 +3965,6 @@ TextureImporter:
       fox_150: -187380282
       fox_151: -1078471568
       fox_152: 1133689011
-      fox_153: 1269553832
-      fox_154: -774809176
-      fox_155: 53213981
-      fox_156: 1711155827
       fox_16: 6186286740425068508
       fox_17: 6590537597914649142
       fox_18: 6678324051613599353
