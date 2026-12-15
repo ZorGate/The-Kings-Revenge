@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e92b1deb632be9499dcadbf0c4b9261, type: 3}
+  m_Name: CloakDude
+  m_EditorClassIdentifier: Assembly-CSharp::ActorSO
+  actorname: 
+  portrait: {fileID: -8000372552950677434, guid: 5c5fb72cdbe1c2e4baabe094494e937d, type: 3}

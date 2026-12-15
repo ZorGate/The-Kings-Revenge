@@ -1,0 +1,68 @@
+using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
+
+public class DialogueManager : MonoBehaviour
+{
+    public static DialogueManager Instance;
+
+    [Header("UI References")]
+    public Image portrait;
+    public TMP_Text dialogue;
+    public bool isDialogueActive;
+    public CanvasGroup canvasGroup;
+
+    private DialogueSO currentDialogue;
+    private int dialogueIndex;
+
+    private void Start()
+    {
+        //gameObject.SetActive(false);
+    }
+
+    private void Awake() {
+        if (Instance == null) {
+            Instance = this;
+        } else {
+            Destroy(gameObject);
+        }
+        canvasGroup.alpha = 0;
+        canvasGroup.interactable = false;
+        canvasGroup.blocksRaycasts = false;
+    }
+
+    public void StartDialogue(DialogueSO dialogueSO){
+        currentDialogue = dialogueSO;
+        dialogueIndex = 0;
+        isDialogueActive = true;
+        ShowDialogue();
+    }
+
+    private void ShowDialogue() {
+        DialogueLine line = currentDialogue.lines[dialogueIndex];
+        portrait.sprite = line.speaker.portrait;
+        dialogue.text = line.text;
+        canvasGroup.alpha = 1;
+        canvasGroup.interactable = true;
+        canvasGroup.blocksRaycasts = true;
+        dialogueIndex++;
+    }
+
+    public void AdvanceDialogue() {
+        if (dialogueIndex < currentDialogue.lines.Length) {
+            ShowDialogue();
+        } else
+        {
+            EndDialogue();
+        }
+    }
+
+    public void EndDialogue()
+    {
+        dialogueIndex = 0;
+        isDialogueActive = false;
+        canvasGroup.alpha = 0;
+        canvasGroup.interactable = false;
+        canvasGroup.blocksRaycasts = false;
+    }
+}
