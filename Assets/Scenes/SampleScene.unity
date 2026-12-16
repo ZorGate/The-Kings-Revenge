@@ -778,6 +778,7 @@ GameObject:
   - component: {fileID: 213235404}
   - component: {fileID: 213235406}
   - component: {fileID: 213235405}
+  - component: {fileID: 213235407}
   m_Layer: 5
   m_Name: npctext
   m_TagString: Untagged
@@ -904,6 +905,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 213235403}
   m_CullTransparentMesh: 1
+--- !u!114 &213235407
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213235403}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 685c0e5521a48fe4bb840ab788d6119f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueWrite
+  textBox: {fileID: 213235405}
+  delay: 0.05
+  fullText: 
 --- !u!114 &287945771
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9914,7 +9930,7 @@ Rigidbody2D:
   m_UseAutoMass: 0
   m_Mass: 1
   m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_AngularDamping: 0
   m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -9923,7 +9939,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
@@ -9976,10 +9992,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dec1d94f5bb1ba94d8943e6ca436155e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  speed: 3
+  speed: 4
   facing: 1
+  canMove: 1
   rb: {fileID: 836159942}
   animator: {fileID: 836159945}
+  horizontal: 1
+  vertical: 0
 --- !u!95 &836159945
 Animator:
   serializedVersion: 7
@@ -10293,6 +10312,7 @@ GameObject:
   - component: {fileID: 1116869141}
   - component: {fileID: 1116869140}
   - component: {fileID: 1116869139}
+  - component: {fileID: 1116869144}
   - component: {fileID: 1116869143}
   m_Layer: 5
   m_Name: Dialogue
@@ -10400,9 +10420,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueManager
   portrait: {fileID: 1249316014}
-  dialogue: {fileID: 213235405}
   isDialogueActive: 0
-  dialogueIndex: 0
+  canvasGroup: {fileID: 1116869144}
+  playerController: {fileID: 836159944}
+  dialogueWrite: {fileID: 213235407}
+--- !u!225 &1116869144
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1116869138}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!114 &1237256148
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -8,10 +8,11 @@ public class DialogueManager : MonoBehaviour
 
     [Header("UI References")]
     public Image portrait;
-    public TMP_Text dialogue;
+    //public TMP_Text dialogue;
     public bool isDialogueActive;
     public CanvasGroup canvasGroup;
     public PlayerController playerController;
+    public DialogueWrite dialogueWrite;
 
     private DialogueSO currentDialogue;
     private int dialogueIndex;
@@ -48,7 +49,8 @@ public class DialogueManager : MonoBehaviour
     private void ShowDialogue() {
         DialogueLine line = currentDialogue.lines[dialogueIndex];
         portrait.sprite = line.speaker.portrait;
-        dialogue.text = line.text;
+        dialogueWrite.fullText = line.text;
+        dialogueWrite.StartCoroutine(dialogueWrite.Write());
         canvasGroup.alpha = 1;
         canvasGroup.interactable = true;
         canvasGroup.blocksRaycasts = true;
