@@ -11,6 +11,7 @@ public class DialogueManager : MonoBehaviour
     public TMP_Text dialogue;
     public bool isDialogueActive;
     public CanvasGroup canvasGroup;
+    public PlayerController playerController;
 
     private DialogueSO currentDialogue;
     private int dialogueIndex;
@@ -32,6 +33,12 @@ public class DialogueManager : MonoBehaviour
     }
 
     public void StartDialogue(DialogueSO dialogueSO){
+        playerController.canMove = false;
+        playerController.horizontal = 0;
+        playerController.vertical = 0;
+        playerController.animator.SetFloat("horizontal", 0);
+        playerController.animator.SetFloat("vertical", 0);
+        playerController.rb.simulated = false;
         currentDialogue = dialogueSO;
         dialogueIndex = 0;
         isDialogueActive = true;
@@ -64,5 +71,7 @@ public class DialogueManager : MonoBehaviour
         canvasGroup.alpha = 0;
         canvasGroup.interactable = false;
         canvasGroup.blocksRaycasts = false;
+        playerController.canMove = true;
+        playerController.rb.simulated = true;
     }
 }

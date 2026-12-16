@@ -4,7 +4,6 @@ using UnityEngine;
 public class NPCInteract : MonoBehaviour
 {
     public GameObject fox;
-
     public DialogueSO dialogueSO;
     
     // Update is called once per frame
