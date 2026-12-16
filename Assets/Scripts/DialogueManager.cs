@@ -50,7 +50,7 @@ public class DialogueManager : MonoBehaviour
         DialogueLine line = currentDialogue.lines[dialogueIndex];
         portrait.sprite = line.speaker.portrait;
         dialogueWrite.fullText = line.text;
-        dialogueWrite.StartCoroutine(dialogueWrite.Write());
+        dialogueWrite.Write();
         canvasGroup.alpha = 1;
         canvasGroup.interactable = true;
         canvasGroup.blocksRaycasts = true;
