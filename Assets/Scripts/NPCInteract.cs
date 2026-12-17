@@ -17,5 +17,9 @@ public class NPCInteract : MonoBehaviour
                 DialogueManager.Instance.StartDialogue(dialogueSO);
             }
         }
+        if (Input.GetKeyDown(KeyCode.X))
+        {
+            dialogueWrite.done=true;
+        }
     }
 }

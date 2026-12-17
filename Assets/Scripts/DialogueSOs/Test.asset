@@ -12,4 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78dafbfe95ca3554c893e5f548e09a2e, type: 3}
   m_Name: Test
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
-  lines: []
+  lines:
+  - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    text: This is a test. Hello!!! Banana bread is awesome sauce...
+  - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    text: HELLO WORLD!!!
+  - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    text: as you can see, this works (or not)

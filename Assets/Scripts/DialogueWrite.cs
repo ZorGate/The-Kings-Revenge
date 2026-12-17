@@ -10,34 +10,23 @@ public class DialogueWrite : MonoBehaviour
     public float delay = 0.1f;
     public string fullText;
     public bool done = true;
-    //remove these later
-    public string[] splitText;
-    public int length;
-    public int index;
-    public string newT;
-    //
 
     public void Write() {
         if (WriteCoroutine() != null) {
             StopCoroutine(WriteCoroutine());
         }
-        splitText = fullText.Split(" ");
+        string[] splitText = fullText.Split(" ");
         int lineLength = 0;
         string newText = "";
         for (int i = 0; i < splitText.Length; i++) {
-            //remove later
-            length = splitText.Length;
-            index = i;
-            //
-            if (lineLength + splitText.GetLength(i) + 1 <= 26) { //if the total line's length with the next word is less than or equal to 26
-                newText = newText + " " + splitText[i]; //add the next word to newText
-                lineLength = lineLength + splitText.GetLength(i) + 1;
+            if (lineLength + splitText[i].Length <= 23) { //if the total line's length with the next word is less than or equal to 26
+                newText = newText + splitText[i] + " "; //add the next word to newText
+                lineLength = newText.Length;
             } else {
-                for (int j = 26 - (lineLength + splitText.GetLength(i)); j > 0; j--) {
+                for (int j = 24 - (lineLength + splitText[i].Length); j > 0; j--) {
                     newText = newText + " ";
                 }
             }
-            newT = newText;
         }
         StartCoroutine(WriteCoroutine());
     }
@@ -45,13 +34,13 @@ public class DialogueWrite : MonoBehaviour
     public IEnumerator WriteCoroutine(){
         done = false;
         for (int i = 0; i < fullText.Length+1; i++){
-            textBox.text = fullText.Substring(0,i);
+            textBox.text = "<mspace=40>" + fullText.Substring(0,i);
             yield return new WaitForSeconds(delay);
-            if  (Input.GetKeyDown(KeyCode.X)) {
+            if (done) {
                 break;
             }
         }
-        textBox.text = fullText;
+        textBox.text = "<mspace=40>" + fullText;
         done = true;
     }
 

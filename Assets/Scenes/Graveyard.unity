@@ -825,7 +825,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: The quick brown fox jumped over the lazy dog... and then the dog jumped over the fox and it exploded. tragic.
+  m_text: <mspace=40>abcdefghijklmnopqrstuvwxyz
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 3f36bb706111b3940b40bcb19691ab96, type: 2}
   m_sharedMaterial: {fileID: 6194291398134512727, guid: 3f36bb706111b3940b40bcb19691ab96, type: 2}
@@ -891,7 +891,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 37.33777, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -918,8 +918,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueWrite
   textBox: {fileID: 213235405}
-  delay: 0.05
+  delay: 0.045
   fullText: 
+  done: 1
 --- !u!114 &287945771
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1968,7 +1969,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   fox: {fileID: 836159938}
-  dialogueSO: {fileID: 11400000, guid: 9d8a43850a8a5684e98f42017f4d63ae, type: 2}
+  dialogueSO: {fileID: 11400000, guid: 374e884bb77c51c49855a0eceaff467d, type: 2}
+  dialogueWrite: {fileID: 213235407}
 --- !u!114 &511593434
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2103,9 +2105,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0
+    x: 0.25
     y: 0
-    width: 1
+    width: 0.5
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
