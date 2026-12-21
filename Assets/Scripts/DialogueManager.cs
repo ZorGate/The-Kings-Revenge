@@ -8,7 +8,6 @@ public class DialogueManager : MonoBehaviour
 
     [Header("UI References")]
     public Image portrait;
-    //public TMP_Text dialogue;
     public bool isDialogueActive;
     public CanvasGroup canvasGroup;
     public PlayerController playerController;
@@ -16,11 +15,6 @@ public class DialogueManager : MonoBehaviour
 
     private DialogueSO currentDialogue;
     private int dialogueIndex;
-
-    private void Start()
-    {
-        //gameObject.SetActive(false);
-    }
 
     private void Awake() {
         if (Instance == null) {

@@ -8,7 +8,7 @@ public class DialogueSO : ScriptableObject {
 [System.Serializable]
 public class DialogueLine {
     public ActorSO speaker;
-    
+
     //public string animation;
     
     [TextArea(1,3)] public string text;

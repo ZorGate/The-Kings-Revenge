@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
-    text: This is a test. Hello!!! Banana bread is awesome sauce...
+    text: This is a test of typewriter functionality
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
     text: HELLO WORLD!!!
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}

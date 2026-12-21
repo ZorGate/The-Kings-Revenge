@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using TMPro;
 using Unity.Tutorials.Editor.Paragraphs;
@@ -10,22 +11,31 @@ public class DialogueWrite : MonoBehaviour
     public float delay = 0.1f;
     public string fullText;
     public bool done = true;
+    public string[] split; //remove later
+    public string newText; //remove later
 
     public void Write() {
+        newText = "";
+
         if (WriteCoroutine() != null) {
             StopCoroutine(WriteCoroutine());
         }
         string[] splitText = fullText.Split(" ");
+        split = splitText;  //remove later
         int lineLength = 0;
-        string newText = "";
-        for (int i = 0; i < splitText.Length; i++) {
-            if (lineLength + splitText[i].Length <= 23) { //if the total line's length with the next word is less than or equal to 26
-                newText = newText + splitText[i] + " "; //add the next word to newText
+        for (int i = 0; i < splitText.Length; i++) { //for each word in splittext
+            if (lineLength + splitText[i].Length < 24) { //if the total line's length with the next word and a space is 24 or less
+                newText += splitText[i] + " "; //add the next word and a space to newText
                 lineLength = newText.Length;
+                Debug.Log("linelength;" + lineLength);
             } else {
-                for (int j = 24 - (lineLength + splitText[i].Length); j > 0; j--) {
-                    newText = newText + " ";
+                Debug.Log("else conditional"); //remove later
+                for (int j = 24 - (lineLength); j > 0; j--) {
+                    newText += " ";
+                    Debug.Log("added whitespace"); //remove later
                 }
+                lineLength = 0;
+                newText += splitText[i] + " ";
             }
         }
         StartCoroutine(WriteCoroutine());
@@ -33,16 +43,16 @@ public class DialogueWrite : MonoBehaviour
 
     public IEnumerator WriteCoroutine(){
         done = false;
-        for (int i = 0; i < fullText.Length+1; i++){
-            textBox.text = "<mspace=40>" + fullText.Substring(0,i);
-            yield return new WaitForSeconds(delay);
+        for (int i = 0; i < newText.Length; i++){
+            textBox.text = "<mspace=40>" + newText.Substring(0,i);
+            if (newText[i] != ' ') {
+                yield return new WaitForSeconds(delay);
+            }
             if (done) {
                 break;
             }
         }
-        textBox.text = "<mspace=40>" + fullText;
+        textBox.text = "<mspace=40>" + newText;
         done = true;
-    }
-
-    
+    }    
 }
