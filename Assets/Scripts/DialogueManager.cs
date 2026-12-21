@@ -8,6 +8,7 @@ public class DialogueManager : MonoBehaviour
 
     [Header("UI References")]
     public Image portrait;
+    public Image textBox;
     public bool isDialogueActive;
     public CanvasGroup canvasGroup;
     public PlayerController playerController;
@@ -28,12 +29,14 @@ public class DialogueManager : MonoBehaviour
     }
 
     public void StartDialogue(DialogueSO dialogueSO){
-        playerController.canMove = false;
-        playerController.horizontal = 0;
-        playerController.vertical = 0;
-        playerController.animator.SetFloat("horizontal", 0);
-        playerController.animator.SetFloat("vertical", 0);
-        playerController.rb.simulated = false;
+        if (playerController != null) {
+            playerController.canMove = false;
+            playerController.horizontal = 0;
+            playerController.vertical = 0;
+            playerController.animator.SetFloat("horizontal", 0);
+            playerController.animator.SetFloat("vertical", 0);
+            playerController.rb.simulated = false;
+        }
         currentDialogue = dialogueSO;
         dialogueIndex = 0;
         isDialogueActive = true;
@@ -42,7 +45,13 @@ public class DialogueManager : MonoBehaviour
 
     private void ShowDialogue() {
         DialogueLine line = currentDialogue.lines[dialogueIndex];
-        portrait.sprite = line.speaker.portrait;
+        textBox.sprite = line.speaker.dialogueBox;
+        if (line.speaker.portrait != null) {
+            portrait.enabled = true;
+            portrait.sprite = line.speaker.portrait;
+        } else {
+            portrait.enabled = false;
+        }
         dialogueWrite.fullText = line.text;
         dialogueWrite.Write();
         canvasGroup.alpha = 1;
@@ -67,7 +76,9 @@ public class DialogueManager : MonoBehaviour
         canvasGroup.alpha = 0;
         canvasGroup.interactable = false;
         canvasGroup.blocksRaycasts = false;
-        playerController.canMove = true;
-        playerController.rb.simulated = true;
+        if (playerController != null) {
+            playerController.canMove = true;
+            playerController.rb.simulated = true;
+        }
     }
 }

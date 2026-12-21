@@ -14,8 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
-    text: This is a test of typewriter functionality
-  - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
-    text: HELLO WORLD!!!
-  - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
-    text: as you can see, this works (or not)
+    text: This is a test of the typewriter text functionality (please work)
+  - speaker: {fileID: 11400000, guid: 6d520ce8ed73e904e9cd2be918f26866, type: 2}
+    text: Oh no where did I go :O
+  - speaker: {fileID: 11400000, guid: 6d520ce8ed73e904e9cd2be918f26866, type: 2}
+    text: ou shii im a different color now
+  - speaker: {fileID: 11400000, guid: 1fbbe461fa34bf94b8d2fae8711a66bf, type: 2}
+    text: type shit

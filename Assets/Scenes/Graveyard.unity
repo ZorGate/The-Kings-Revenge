@@ -921,6 +921,7 @@ MonoBehaviour:
   delay: 0.045
   fullText: 
   done: 1
+  newText: 
 --- !u!114 &287945771
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10422,6 +10423,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueManager
   portrait: {fileID: 1249316014}
+  textBox: {fileID: 1014397192}
   isDialogueActive: 0
   canvasGroup: {fileID: 1116869144}
   playerController: {fileID: 836159944}

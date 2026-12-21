@@ -7,6 +7,7 @@ public class DialogueManager2 : MonoBehaviour
     public static DialogueManager2 Instance;
 
     [Header("UI References")]
+    public Sprite textBox;
     public bool isDialogueActive;
     public CanvasGroup canvasGroup;
     public DialogueWrite dialogueWrite;
@@ -34,6 +35,7 @@ public class DialogueManager2 : MonoBehaviour
 
     private void ShowDialogue() {
         DialogueLine line = currentDialogue.lines[dialogueIndex];
+        textBox = line.speaker.dialogueBox;
         dialogueWrite.fullText = line.text;
         dialogueWrite.Write();
         canvasGroup.alpha = 1;

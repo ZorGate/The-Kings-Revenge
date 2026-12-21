@@ -11,8 +11,7 @@ public class DialogueWrite : MonoBehaviour
     public float delay = 0.1f;
     public string fullText;
     public bool done = true;
-    public string[] split; //remove later
-    public string newText; //remove later
+    public string newText;
 
     public void Write() {
         newText = "";
@@ -21,18 +20,15 @@ public class DialogueWrite : MonoBehaviour
             StopCoroutine(WriteCoroutine());
         }
         string[] splitText = fullText.Split(" ");
-        split = splitText;  //remove later
         int lineLength = 0;
         for (int i = 0; i < splitText.Length; i++) { //for each word in splittext
             if (lineLength + splitText[i].Length < 24) { //if the total line's length with the next word and a space is 24 or less
                 newText += splitText[i] + " "; //add the next word and a space to newText
-                lineLength = newText.Length;
-                Debug.Log("linelength;" + lineLength);
+                lineLength = newText.Length % 24;
             } else {
-                Debug.Log("else conditional"); //remove later
-                for (int j = 24 - (lineLength); j > 0; j--) {
+                for (int j = 24 - lineLength; j >= 1; j--) {
                     newText += " ";
-                    Debug.Log("added whitespace"); //remove later
+                    Debug.Log("added whitespace");
                 }
                 lineLength = 0;
                 newText += splitText[i] + " ";
