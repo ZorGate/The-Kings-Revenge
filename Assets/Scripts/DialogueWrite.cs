@@ -41,7 +41,11 @@ public class DialogueWrite : MonoBehaviour
         done = false;
         for (int i = 0; i < newText.Length; i++){
             textBox.text = "<mspace=40>" + newText.Substring(0,i);
-            if (newText[i] != ' ') {
+            if (i > 0) {
+                if (!(newText[i-1] == ' ' && newText[i] == ' ')) {
+                    yield return new WaitForSeconds(delay);
+                }
+            } else {
                 yield return new WaitForSeconds(delay);
             }
             if (done) {

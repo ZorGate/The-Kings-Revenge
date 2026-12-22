@@ -50,7 +50,9 @@ public class DialogueManager : MonoBehaviour
             portrait.enabled = true;
             portrait.sprite = line.speaker.portrait;
         } else {
-            portrait.enabled = false;
+            if (line.speaker.portrait != null) {
+                portrait.enabled = false;
+            }
         }
         dialogueWrite.fullText = line.text;
         dialogueWrite.Write();

@@ -154,12 +154,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IntroScript
   canvasGroup: {fileID: 296653105}
-  text: {fileID: 1696774199}
-  textBox: {fileID: 1620114543}
-  whiteBox: {fileID: -448407072, guid: d84e3a047d4fa0946afeac664706f62c, type: 3}
-  greenBox: {fileID: -1878204206, guid: d84e3a047d4fa0946afeac664706f62c, type: 3}
+  dialogueSO: {fileID: 11400000, guid: 33f862182c139f74ab5447faa531d9ae, type: 2}
   audioSource: {fileID: 1640960172}
   boom: {fileID: 8300000, guid: 2729a645dd26ee145a9e20bb055a399b, type: 3}
+  click: {fileID: 8300000, guid: 1f1e14886aba4864c99155ac0f01c8bc, type: 3}
+  dialogueWrite: {fileID: 1696774200}
 --- !u!225 &296653105
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -269,7 +268,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2de5e74d69bcfa84aa258d1b44a1aee8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueManager
-  portrait: {fileID: 1620114543}
+  portrait: {fileID: 0}
+  textBox: {fileID: 1620114543}
   isDialogueActive: 0
   canvasGroup: {fileID: 296653105}
   playerController: {fileID: 0}
@@ -627,7 +627,6 @@ GameObject:
   - component: {fileID: 1696774201}
   - component: {fileID: 1696774199}
   - component: {fileID: 1696774200}
-  - component: {fileID: 1696774203}
   m_Layer: 5
   m_Name: npctext
   m_TagString: Untagged
@@ -743,6 +742,7 @@ MonoBehaviour:
   delay: 0.045
   fullText: 
   done: 1
+  newText: 
 --- !u!222 &1696774201
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -770,22 +770,6 @@ RectTransform:
   m_AnchoredPosition: {x: 75, y: -295}
   m_SizeDelta: {x: 1000, y: 300}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1696774203
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1696774198}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 685c0e5521a48fe4bb840ab788d6119f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DialogueWrite
-  textBox: {fileID: 0}
-  delay: 0.1
-  fullText: 
-  done: 1
 --- !u!1 &1743318591
 GameObject:
   m_ObjectHideFlags: 0

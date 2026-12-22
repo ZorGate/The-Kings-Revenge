@@ -8,12 +8,11 @@ using UnityEngine.UI;
 public class IntroScript : MonoBehaviour
 {
     public CanvasGroup canvasGroup;
-    public TMP_Text text;
-    public UnityEngine.UI.Image textBox;
-    public Sprite whiteBox;
-    public Sprite greenBox;
+    public DialogueSO dialogueSO;
     public AudioSource audioSource;
     public AudioClip boom;
+    public AudioClip click;
+    public DialogueWrite dialogueWrite;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -26,6 +25,20 @@ public class IntroScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if (dialogueWrite.done & Input.GetKeyDown(KeyCode.Z)) {
+            if (DialogueManager.Instance.isDialogueActive) {
+                audioSource.clip = click;
+                audioSource.Play();
+                DialogueManager.Instance.AdvanceDialogue();
+            } else {
+                DialogueManager.Instance.StartDialogue(dialogueSO);
+                audioSource.clip = click;
+                audioSource.Play();
+            }
+        }
+        if (Input.GetKeyDown(KeyCode.X))
+        {
+            dialogueWrite.done=true;
+        }
     }
 }
