@@ -28,7 +28,6 @@ public class DialogueWrite : MonoBehaviour
             } else {
                 for (int j = 24 - lineLength; j >= 1; j--) {
                     newText += " ";
-                    Debug.Log("added whitespace");
                 }
                 lineLength = 0;
                 newText += splitText[i] + " ";

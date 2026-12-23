@@ -2,6 +2,7 @@ using Microsoft.Unity.VisualStudio.Editor;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 [System.Serializable]
@@ -13,6 +14,7 @@ public class IntroScript : MonoBehaviour
     public AudioClip boom;
     public AudioClip click;
     public DialogueWrite dialogueWrite;
+    public DialogueManager dialogueManager;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -26,10 +28,14 @@ public class IntroScript : MonoBehaviour
     void Update()
     {
         if (dialogueWrite.done & Input.GetKeyDown(KeyCode.Z)) {
-            if (DialogueManager.Instance.isDialogueActive) {
-                audioSource.clip = click;
-                audioSource.Play();
-                DialogueManager.Instance.AdvanceDialogue();
+            if (dialogueManager.isDialogueActive) {
+                if (dialogueManager.dialogueIndex == 13) {
+                    SceneManager.LoadScene("ChooseName");
+                } else {
+                    audioSource.clip = click;
+                    audioSource.Play();
+                    DialogueManager.Instance.AdvanceDialogue();
+                }
             } else {
                 DialogueManager.Instance.StartDialogue(dialogueSO);
                 audioSource.clip = click;

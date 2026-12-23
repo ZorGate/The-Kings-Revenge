@@ -14,24 +14,41 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: 6d520ce8ed73e904e9cd2be918f26866, type: 2}
+    shaky: 0
     text: ...
   - speaker: {fileID: 11400000, guid: 6d520ce8ed73e904e9cd2be918f26866, type: 2}
+    shaky: 0
     text: Are you sure this is safe?
   - speaker: {fileID: 11400000, guid: 1fbbe461fa34bf94b8d2fae8711a66bf, type: 2}
+    shaky: 0
     text: Hm?
   - speaker: {fileID: 11400000, guid: 1fbbe461fa34bf94b8d2fae8711a66bf, type: 2}
+    shaky: 0
     text: Why not?
   - speaker: {fileID: 11400000, guid: 6d520ce8ed73e904e9cd2be918f26866, type: 2}
+    shaky: 0
     text: Well...
   - speaker: {fileID: 11400000, guid: 6d520ce8ed73e904e9cd2be918f26866, type: 2}
+    shaky: 0
     text: What if something goes wrong?
   - speaker: {fileID: 11400000, guid: 1fbbe461fa34bf94b8d2fae8711a66bf, type: 2}
+    shaky: 0
     text: I don't know, I...
   - speaker: {fileID: 11400000, guid: 6d520ce8ed73e904e9cd2be918f26866, type: 2}
-    text: Oh shit
+    shaky: 0
+    text: Oh shit.
   - speaker: {fileID: 11400000, guid: 1fbbe461fa34bf94b8d2fae8711a66bf, type: 2}
+    shaky: 0
     text: What? Don't tell me it's-
   - speaker: {fileID: 11400000, guid: 6d520ce8ed73e904e9cd2be918f26866, type: 2}
-    text: It's awake
+    shaky: 0
+    text: It's awake.
   - speaker: {fileID: 11400000, guid: 1fbbe461fa34bf94b8d2fae8711a66bf, type: 2}
+    shaky: 0
     text: Dawg.
+  - speaker: {fileID: 11400000, guid: 1fbbe461fa34bf94b8d2fae8711a66bf, type: 2}
+    shaky: 0
+    text: Well we've got to name it then.
+  - speaker: {fileID: 11400000, guid: 6d520ce8ed73e904e9cd2be918f26866, type: 2}
+    shaky: 0
+    text: Right...

@@ -10317,6 +10317,7 @@ GameObject:
   - component: {fileID: 1116869139}
   - component: {fileID: 1116869144}
   - component: {fileID: 1116869143}
+  - component: {fileID: 1116869145}
   m_Layer: 5
   m_Name: Dialogue
   m_TagString: Untagged
@@ -10428,6 +10429,7 @@ MonoBehaviour:
   canvasGroup: {fileID: 1116869144}
   playerController: {fileID: 836159944}
   dialogueWrite: {fileID: 213235407}
+  wobblyText: {fileID: 1116869145}
 --- !u!225 &1116869144
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -10440,6 +10442,20 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
+--- !u!114 &1116869145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1116869138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31306bf1c3aa41f45a1572fcd7192bdf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WobblyText
+  textComponent: {fileID: 213235405}
+  enableWobble: 1
 --- !u!114 &1237256148
 MonoBehaviour:
   m_ObjectHideFlags: 0

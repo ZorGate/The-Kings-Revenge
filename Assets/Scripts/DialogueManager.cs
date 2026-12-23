@@ -13,9 +13,10 @@ public class DialogueManager : MonoBehaviour
     public CanvasGroup canvasGroup;
     public PlayerController playerController;
     public DialogueWrite dialogueWrite;
+    public WobblyText wobblyText;
+    public int dialogueIndex;
 
     private DialogueSO currentDialogue;
-    private int dialogueIndex;
 
     private void Awake() {
         if (Instance == null) {
@@ -45,7 +46,13 @@ public class DialogueManager : MonoBehaviour
 
     private void ShowDialogue() {
         DialogueLine line = currentDialogue.lines[dialogueIndex];
+        if (line.shaky) {
+            wobblyText.enableWobble = true;
+        } else {
+            wobblyText.enableWobble = false;
+        }
         if (line.speaker.dialogueBox != null) {
+            textBox.enabled = true;
             textBox.sprite = line.speaker.dialogueBox;
         } else {
             textBox.enabled = false;
@@ -54,7 +61,7 @@ public class DialogueManager : MonoBehaviour
             portrait.enabled = true;
             portrait.sprite = line.speaker.portrait;
         } else {
-            if (line.speaker.portrait != null) {
+            if (portrait != null) {
                 portrait.enabled = false;
             }
         }
@@ -70,8 +77,7 @@ public class DialogueManager : MonoBehaviour
     public void AdvanceDialogue() {
         if (dialogueIndex < currentDialogue.lines.Length) {
             ShowDialogue();
-        } else
-        {
+        } else {
             EndDialogue();
         }
     }
