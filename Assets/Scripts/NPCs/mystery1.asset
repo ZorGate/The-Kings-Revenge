@@ -14,4 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ActorSO
   actorname: Mystery 1
   portrait: {fileID: 0}
-  dialogueBox: {fileID: -448407072, guid: d84e3a047d4fa0946afeac664706f62c, type: 3}
+  dialogueBox: {fileID: 0}
+  textColor: {r: 0.105558634, g: 1, b: 0, a: 1}

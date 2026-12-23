@@ -45,7 +45,11 @@ public class DialogueManager : MonoBehaviour
 
     private void ShowDialogue() {
         DialogueLine line = currentDialogue.lines[dialogueIndex];
-        textBox.sprite = line.speaker.dialogueBox;
+        if (line.speaker.dialogueBox != null) {
+            textBox.sprite = line.speaker.dialogueBox;
+        } else {
+            textBox.enabled = false;
+        }
         if (line.speaker.portrait != null) {
             portrait.enabled = true;
             portrait.sprite = line.speaker.portrait;
@@ -54,6 +58,7 @@ public class DialogueManager : MonoBehaviour
                 portrait.enabled = false;
             }
         }
+        dialogueWrite.textBox.color = line.speaker.textColor;
         dialogueWrite.fullText = line.text;
         dialogueWrite.Write();
         canvasGroup.alpha = 1;

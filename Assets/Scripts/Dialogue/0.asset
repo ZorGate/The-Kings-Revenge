@@ -28,6 +28,10 @@ MonoBehaviour:
   - speaker: {fileID: 11400000, guid: 1fbbe461fa34bf94b8d2fae8711a66bf, type: 2}
     text: I don't know, I...
   - speaker: {fileID: 11400000, guid: 6d520ce8ed73e904e9cd2be918f26866, type: 2}
-    text: SHIT
+    text: Oh shit
   - speaker: {fileID: 11400000, guid: 1fbbe461fa34bf94b8d2fae8711a66bf, type: 2}
-    text: WHAT WAS THAT
+    text: What? Don't tell me it's-
+  - speaker: {fileID: 11400000, guid: 6d520ce8ed73e904e9cd2be918f26866, type: 2}
+    text: It's awake
+  - speaker: {fileID: 11400000, guid: 1fbbe461fa34bf94b8d2fae8711a66bf, type: 2}
+    text: Dawg.

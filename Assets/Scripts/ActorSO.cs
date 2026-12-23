@@ -10,5 +10,6 @@ public class ActorSO : ScriptableObject {
     public string actorname;
     public Sprite portrait;
     public Sprite dialogueBox;
+    public Color textColor;
     //public Animator animator;
 }

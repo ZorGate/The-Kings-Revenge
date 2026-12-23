@@ -15,3 +15,4 @@ MonoBehaviour:
   actorname: Cloak Dude
   portrait: {fileID: -8000372552950677434, guid: 5c5fb72cdbe1c2e4baabe094494e937d, type: 3}
   dialogueBox: {fileID: -6609137868818138699, guid: d84e3a047d4fa0946afeac664706f62c, type: 3}
+  textColor: {r: 1, g: 1, b: 1, a: 1}
