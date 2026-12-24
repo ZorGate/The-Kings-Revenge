@@ -550,8 +550,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 696092328}
   enableWobble: 1
-  wobbleFactor: 20
-  delay: 0.01
+  wobbleFactor: 10
+  delay: 0.05
 --- !u!1 &957535459
 GameObject:
   m_ObjectHideFlags: 0

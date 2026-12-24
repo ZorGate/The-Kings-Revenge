@@ -12,19 +12,26 @@ public class WobblyText : MonoBehaviour
 
     public float delay = 0.01f;
 
-    // Update is called once per frame
+    bool coroutineRunning = false;
+
+    Coroutine lastCoroutine = null;
 
     void Update()
     {   
-        if (enableWobble && Shake() == null) { //need to fix -- the shake isn't appearing
-            StartCoroutine(Shake());
-        } else if (Shake() != null) {
-            StopCoroutine(Shake());
+        if (enableWobble) {
+            if (!coroutineRunning) {
+                lastCoroutine = StartCoroutine(Shake());
+            }
+        } else if (coroutineRunning) {
+            Debug.Log("stopped coroutine");  
+            StopCoroutine(lastCoroutine);
+            coroutineRunning = false;
         }
     }
 
     public IEnumerator Shake() {
         for (;;) {
+            coroutineRunning = true;
             yield return new WaitForSeconds(delay);
 
             textComponent.ForceMeshUpdate();

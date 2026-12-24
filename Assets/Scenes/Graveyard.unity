@@ -2106,9 +2106,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.25
+    x: 0
     y: 0
-    width: 0.5
+    width: 1
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
@@ -10430,6 +10430,7 @@ MonoBehaviour:
   playerController: {fileID: 836159944}
   dialogueWrite: {fileID: 213235407}
   wobblyText: {fileID: 1116869145}
+  dialogueIndex: 0
 --- !u!225 &1116869144
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -10455,7 +10456,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 213235405}
-  enableWobble: 1
+  enableWobble: 0
+  wobbleFactor: 2
+  delay: 0.01
 --- !u!114 &1237256148
 MonoBehaviour:
   m_ObjectHideFlags: 0

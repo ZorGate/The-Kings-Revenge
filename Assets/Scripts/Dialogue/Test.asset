@@ -25,3 +25,6 @@ MonoBehaviour:
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
     shaky: 1
     text: shaky shaky (im super scared)
+  - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    shaky: 0
+    text: im not scared anymore
