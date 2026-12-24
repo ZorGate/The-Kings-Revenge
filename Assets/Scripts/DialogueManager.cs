@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.UI;
-using TMPro;
 
 public class DialogueManager : MonoBehaviour
 {
@@ -66,7 +65,7 @@ public class DialogueManager : MonoBehaviour
             }
         }
         dialogueWrite.textBox.color = line.speaker.textColor;
-        dialogueWrite.fullText = line.text;
+        dialogueWrite.fullText = line.text.Replace("$name", NameSelection.name);
         dialogueWrite.Write();
         canvasGroup.alpha = 1;
         canvasGroup.interactable = true;

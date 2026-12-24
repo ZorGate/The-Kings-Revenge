@@ -1,9 +1,6 @@
-using System;
 using System.Collections;
 using TMPro;
-using Unity.Tutorials.Editor.Paragraphs;
 using UnityEngine;
-using UnityEngine.UI;
 
 public class DialogueWrite : MonoBehaviour
 {

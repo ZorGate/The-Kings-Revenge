@@ -157,10 +157,10 @@ MonoBehaviour:
   canvasGroup: {fileID: 296653105}
   dialogueSO: {fileID: 11400000, guid: 33f862182c139f74ab5447faa531d9ae, type: 2}
   audioSource: {fileID: 1640960172}
-  boom: {fileID: 8300000, guid: 2729a645dd26ee145a9e20bb055a399b, type: 3}
-  click: {fileID: 8300000, guid: 1f1e14886aba4864c99155ac0f01c8bc, type: 3}
+  boom: {fileID: 8300000, guid: 044176ca7ac644e418eb262d2e6e1a6c, type: 3}
   dialogueWrite: {fileID: 1696774200}
   dialogueManager: {fileID: 296653110}
+  nextScene: ChooseName
 --- !u!225 &296653105
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -293,6 +293,7 @@ MonoBehaviour:
   textComponent: {fileID: 1696774199}
   enableWobble: 1
   wobbleFactor: 4
+  delay: 0.01
 --- !u!1 &595385911
 GameObject:
   m_ObjectHideFlags: 0

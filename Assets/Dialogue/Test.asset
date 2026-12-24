@@ -15,7 +15,10 @@ MonoBehaviour:
   lines:
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
     shaky: 0
-    text: This is a test of the typewriter text functionality (please work)
+    text: 'this should say chara: $name'
+  - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    shaky: 0
+    text: This is a test of the typewriter text functionality
   - speaker: {fileID: 11400000, guid: 6d520ce8ed73e904e9cd2be918f26866, type: 2}
     shaky: 0
     text: Oh no where did I go :O

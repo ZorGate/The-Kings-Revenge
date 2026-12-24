@@ -1,6 +1,6 @@
 using UnityEngine;
 using TMPro;
-using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class NameSelection : MonoBehaviour
 {
@@ -10,15 +10,19 @@ public class NameSelection : MonoBehaviour
 
     public int index = 0;
 
-    public string name = "";
+    public static string name = "Chara";
 
     string upperAlphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
     string lowerAlphabet = "abcdefghijklmnopqrstuvwxyz";
 
+    void Start() {
+        name =  "";
+    }
+
     // Update is called once per frame
     void Update()
     {
-        nameText.text = name;
+        nameText.text = "<mspace=60>" + name;
 
         foreach (TMP_Text letter in letters) {
             letter.color = Color.white;
@@ -48,10 +52,11 @@ public class NameSelection : MonoBehaviour
             index -= 7;
         }
 
-        if (name.Length < 8) {
+        if (name.Length < 9) {
             if (Input.GetKeyDown(KeyCode.Z)) {
                 if (index == 26  && name.Length != 0) {
-                    nameText.color = Color.yellow;
+                    Debug.Log("length: " + name.Length);
+                    SceneManager.LoadScene("Intro2");
                 } else {
                     name += upperAlphabet[index];
                 }
