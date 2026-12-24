@@ -273,7 +273,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 142163264}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &331699861
 GameObject:
   m_ObjectHideFlags: 0
@@ -426,7 +427,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 331699863}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &464233066
 GameObject:
   m_ObjectHideFlags: 0
@@ -716,7 +718,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 482258254}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &497007122
 GameObject:
   m_ObjectHideFlags: 0
@@ -871,7 +874,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 497007124}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &867003250
 GameObject:
   m_ObjectHideFlags: 0
@@ -1024,7 +1028,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 867003252}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &888821118
 GameObject:
   m_ObjectHideFlags: 0
@@ -1177,7 +1182,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 888821120}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1001540452
 GameObject:
   m_ObjectHideFlags: 0
@@ -1330,7 +1336,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1001540454}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1050387190
 GameObject:
   m_ObjectHideFlags: 0
@@ -1483,7 +1490,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1050387192}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1118826912
 GameObject:
   m_ObjectHideFlags: 0
@@ -1636,7 +1644,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1118826914}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1147408683
 GameObject:
   m_ObjectHideFlags: 0
@@ -1789,7 +1798,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1147408685}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1156470660
 GameObject:
   m_ObjectHideFlags: 0
@@ -1933,6 +1943,36 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc4d1289d0a486e42859e56312801db1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  nameText: {fileID: 1866699507}
+  letters:
+  - {fileID: 142163264}
+  - {fileID: 1570201645}
+  - {fileID: 1696297483}
+  - {fileID: 1715569717}
+  - {fileID: 1462202412}
+  - {fileID: 482258254}
+  - {fileID: 1344668231}
+  - {fileID: 1118826914}
+  - {fileID: 2024296782}
+  - {fileID: 1165660864}
+  - {fileID: 1436698655}
+  - {fileID: 1818942205}
+  - {fileID: 1577876587}
+  - {fileID: 2001526929}
+  - {fileID: 331699863}
+  - {fileID: 1537026348}
+  - {fileID: 1001540454}
+  - {fileID: 1147408685}
+  - {fileID: 1169269802}
+  - {fileID: 497007124}
+  - {fileID: 2121284410}
+  - {fileID: 1436191198}
+  - {fileID: 867003252}
+  - {fileID: 1050387192}
+  - {fileID: 1862834496}
+  - {fileID: 888821120}
+  index: 0
+  name: 
 --- !u!1 &1165660862
 GameObject:
   m_ObjectHideFlags: 0
@@ -2085,7 +2125,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1165660864}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1169269800
 GameObject:
   m_ObjectHideFlags: 0
@@ -2238,7 +2279,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1169269802}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1344668229
 GameObject:
   m_ObjectHideFlags: 0
@@ -2393,7 +2435,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1344668231}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1436191196
 GameObject:
   m_ObjectHideFlags: 0
@@ -2548,7 +2591,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1436191198}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1436698653
 GameObject:
   m_ObjectHideFlags: 0
@@ -2703,7 +2747,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1436698655}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1462202410
 GameObject:
   m_ObjectHideFlags: 0
@@ -2856,7 +2901,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1462202412}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1537026346
 GameObject:
   m_ObjectHideFlags: 0
@@ -3009,7 +3055,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1537026348}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1570201643
 GameObject:
   m_ObjectHideFlags: 0
@@ -3164,7 +3211,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1570201645}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1577876585
 GameObject:
   m_ObjectHideFlags: 0
@@ -3317,7 +3365,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1577876587}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1579470677
 GameObject:
   m_ObjectHideFlags: 0
@@ -3549,7 +3598,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1696297483}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1715569715
 GameObject:
   m_ObjectHideFlags: 0
@@ -3702,7 +3752,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1715569717}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1717449608
 GameObject:
   m_ObjectHideFlags: 0
@@ -3992,7 +4043,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1818942205}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1862834494
 GameObject:
   m_ObjectHideFlags: 0
@@ -4145,7 +4197,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 1862834496}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &1866699505
 GameObject:
   m_ObjectHideFlags: 0
@@ -4435,7 +4488,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 2001526929}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &2024296780
 GameObject:
   m_ObjectHideFlags: 0
@@ -4588,7 +4642,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 2024296782}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1 &2121284408
 GameObject:
   m_ObjectHideFlags: 0
@@ -4741,7 +4796,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WobblyText
   textComponent: {fileID: 2121284410}
   enableWobble: 1
-  wobbleFactor: 3
+  wobbleFactor: 2
+  delay: 0.05
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
