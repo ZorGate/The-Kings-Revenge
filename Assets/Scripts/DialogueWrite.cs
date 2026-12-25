@@ -10,6 +10,9 @@ public class DialogueWrite : MonoBehaviour
     public bool done = true;
     public string newText;
 
+    public AudioSource audioSource;
+    public AudioClip speechAudio;
+
     public void Write() {
         newText = "";
 
@@ -39,6 +42,10 @@ public class DialogueWrite : MonoBehaviour
             textBox.text = "<mspace=40>" + newText.Substring(0,i);
             if (i > 0) {
                 if (!(newText[i-1] == ' ' && newText[i] == ' ')) {
+                    if (newText[i-1] != ' ') {
+                        audioSource.clip = speechAudio;
+                        audioSource.Play();
+                    }
                     yield return new WaitForSeconds(delay);
                 }
             } else {

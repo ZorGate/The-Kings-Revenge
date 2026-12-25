@@ -922,6 +922,8 @@ MonoBehaviour:
   fullText: 
   done: 1
   newText: 
+  audioSource: {fileID: 0}
+  speechAudio: {fileID: 0}
 --- !u!114 &287945771
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2106,10 +2108,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0
+    x: 0.26416016
     y: 0
-    width: 1
-    height: 1
+    width: 0.1875
+    height: 0.39257812
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 34
@@ -9893,7 +9895,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -4702544020559098553, guid: d15f4988a25987748bb4e6a0c8c4feb5, type: 3}
+  m_Sprite: {fileID: 7516700194711546371, guid: d15f4988a25987748bb4e6a0c8c4feb5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

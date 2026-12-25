@@ -763,6 +763,8 @@ MonoBehaviour:
   fullText: 
   done: 1
   newText: 
+  audioSource: {fileID: 1640960172}
+  speechAudio: {fileID: 8300000, guid: 4856891aadbaa564ca61153402d9d404, type: 3}
 --- !u!222 &1696774201
 CanvasRenderer:
   m_ObjectHideFlags: 0
