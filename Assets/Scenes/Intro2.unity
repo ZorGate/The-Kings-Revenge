@@ -767,6 +767,8 @@ MonoBehaviour:
   fullText: 
   done: 1
   newText: 
+  audioSource: {fileID: 0}
+  speechAudio: {fileID: 0}
 --- !u!222 &1589407578
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -873,7 +875,7 @@ RectTransform:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 1096319395}
   - {fileID: 1474546448}
   - {fileID: 450142566}
   - {fileID: 1024744941}
+  - {fileID: 1096319395}

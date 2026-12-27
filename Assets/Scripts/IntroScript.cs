@@ -26,7 +26,7 @@ public class IntroScript : MonoBehaviour
     {
         if (dialogueWrite.done & Input.GetKeyDown(KeyCode.Z)) {
             if (dialogueManager.isDialogueActive) {
-                if (dialogueManager.dialogueIndex == 13) {
+                if (dialogueManager.dialogueIndex == dialogueSO.lines.Length) {
                     SceneManager.LoadScene(nextScene);
                 } else {
                     //audioSource.clip = click;

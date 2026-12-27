@@ -54,9 +54,11 @@ public class NameSelection : MonoBehaviour
 
         if (name.Length < 9) {
             if (Input.GetKeyDown(KeyCode.Z)) {
-                if (index == 26  && name.Length != 0) {
-                    Debug.Log("length: " + name.Length);
-                    SceneManager.LoadScene("Intro2");
+                if (index == 26) {
+                    if (name.Length != 0) {
+                        Debug.Log("length: " + name.Length);
+                        SceneManager.LoadScene("Intro2");
+                    }
                 } else {
                     name += upperAlphabet[index];
                 }

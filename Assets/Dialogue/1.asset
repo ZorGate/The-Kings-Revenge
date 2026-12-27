@@ -58,3 +58,6 @@ MonoBehaviour:
   - speaker: {fileID: 11400000, guid: 1fbbe461fa34bf94b8d2fae8711a66bf, type: 2}
     shaky: 0
     text: I just need to...
+  - speaker: {fileID: 11400000, guid: 1fbbe461fa34bf94b8d2fae8711a66bf, type: 2}
+    shaky: 0
+    text: 
