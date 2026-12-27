@@ -42,7 +42,7 @@ public class DialogueWrite : MonoBehaviour
             textBox.text = "<mspace=40>" + newText.Substring(0,i);
             if (i > 0) {
                 if (!(newText[i-1] == ' ' && newText[i] == ' ')) {
-                    if (newText[i-1] != ' ') {
+                    if (newText[i-1] != ' ' && audioSource != null) {
                         audioSource.clip = speechAudio;
                         audioSource.Play();
                     }
