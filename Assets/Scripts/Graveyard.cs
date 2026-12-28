@@ -15,7 +15,7 @@ public class Graveyard : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if ((playerController.animator.GetCurrentAnimatorStateInfo(0).normalizedTime >= 1) && (playerController.inAnimation = true)) {
+        if ((playerController.animator.GetCurrentAnimatorStateInfo(0).normalizedTime >= 1) && playerController.inAnimation) {
             playerController.inAnimation = false;
             playerController.animator.Play("Idle Side");
         }
