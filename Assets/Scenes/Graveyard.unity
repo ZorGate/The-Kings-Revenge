@@ -1047,7 +1047,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: df22f1d6976973944b21eddfa442950e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelChange
-  scene: New Scene
+  scene: Outer Wall
 --- !u!1 &393050523
 GameObject:
   m_ObjectHideFlags: 0
