@@ -14,20 +14,32 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    shaky: 0
     text: Yo!
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    shaky: 0
+    text: $name!
+  - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    shaky: 0
     text: Over here!
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    shaky: 0
     text: You were asleep for a while dude, you remember anything?
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    shaky: 0
     text: ...
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    shaky: 0
     text: I guess not
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    shaky: 0
     text: Well, I gotta say, you look pretty alive for a dead fox.
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    shaky: 0
     text: Everyone thought you were dead. They had a funeral and everything.
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    shaky: 0
     text: They all left halfway through though. Something about discounted gas prices.
   - speaker: {fileID: 11400000, guid: 0a2518ca172a10941a5c60943f5ec3d8, type: 2}
+    shaky: 0
     text: Kinda funny considering nobody has a car.

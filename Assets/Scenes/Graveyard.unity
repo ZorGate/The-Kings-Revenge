@@ -968,7 +968,7 @@ GameObject:
   - component: {fileID: 361031059}
   - component: {fileID: 361031061}
   m_Layer: 0
-  m_Name: LeaveGraveyard
+  m_Name: ToOuterWall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1018,7 +1018,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 11, y: 3}
+  m_Size: {x: 11, y: 1}
   m_EdgeRadius: 0
 --- !u!4 &361031060
 Transform:
@@ -1029,7 +1029,7 @@ Transform:
   m_GameObject: {fileID: 361031058}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 9, y: 28.5, z: 0}
+  m_LocalPosition: {x: 9, y: 27.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1048,6 +1048,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelChange
   scene: Outer Wall
+  playerTransform: {fileID: 836159940}
+  playerCollider: {fileID: 836159943}
+  xExit: 1
+  yExit: 0
+  exitPosX: 9.5
+  exitPosY: 0
+  movDir: 1
+  enterPosX: 0
+  enterPosY: 0
 --- !u!1 &393050523
 GameObject:
   m_ObjectHideFlags: 0
@@ -2436,10 +2445,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.25
+    x: 0.26416016
     y: 0
-    width: 0.5
-    height: 1
+    width: 0.1875
+    height: 0.38964844
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 34

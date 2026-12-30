@@ -10,10 +10,10 @@ public class NameSelection : MonoBehaviour
 
     public int index = 0;
 
-    public static string name = "Chara";
+    public static new string name = "Chara";
 
     string upperAlphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-    string lowerAlphabet = "abcdefghijklmnopqrstuvwxyz";
+    //string lowerAlphabet = "abcdefghijklmnopqrstuvwxyz";
 
     void Start() {
         name =  "";
@@ -57,6 +57,7 @@ public class NameSelection : MonoBehaviour
                 if (index == 26) {
                     if (name.Length != 0) {
                         Debug.Log("length: " + name.Length);
+                        Graveyard.firstTime = true;
                         SceneManager.LoadScene("Intro2");
                     }
                 } else {

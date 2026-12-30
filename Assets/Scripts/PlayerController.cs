@@ -14,22 +14,67 @@ public class PlayerController : MonoBehaviour {
     public float horizontal = 0;
     public float vertical = 0;
 
+    private bool firstFrameDone;
+
+    void Start() {
+        if (LevelChange.exitX != 0) {
+            rb.MovePosition(new Vector2(LevelChange.exitX, 0));
+            /*if (LevelChange.movementDir) {
+                //animator.Play("Idle Front");
+                vertical = 1;
+                horizontal = 0;
+            } else {
+                //animator.Play("Idle Back");
+                vertical = -1;
+                horizontal = 0;
+            }*/
+        }
+        if (LevelChange.exitY != 0) {
+            Debug.Log("exit y value detected");
+            rb.MovePosition(new Vector2(0, LevelChange.exitY));
+            /*if (LevelChange.movementDir)
+            {
+                //same as levelchange.exitx ^^^ but remember to code this later
+            } else
+            {
+                //
+            }*/
+        }
+        firstFrameDone = false;
+    }
+
     void Update()
     {
-        if (!inAnimation) {
-            horizontal = Input.GetAxisRaw("Horizontal"); //right button returns +1, left button returns -1, neither returns 0
-            vertical = Input.GetAxisRaw("Vertical"); //up button returns +1, down button returns -1, neither returns 0
+        if (firstFrameDone) {
+            if (!inAnimation) {
+                if (InputManager.Right()) {
+                    horizontal = 1;
+                } else if (InputManager.Left()) {
+                    horizontal = -1;
+                } else {
+                    horizontal = 0;
+                }
+                if (InputManager.Up()) {
+                    vertical = 1;
+                } else if (InputManager.Down()) {
+                    vertical = -1;
+                } else {
+                    vertical = 0;
+                }
 
-            if (canMove == true) {
-                animator.SetFloat("horizontal", Mathf.Abs(horizontal));
-                animator.SetFloat("vertical", vertical);
+                if (canMove == true) {
+                    animator.SetFloat("horizontal", Mathf.Abs(horizontal));
+                    animator.SetFloat("vertical", vertical);
 
-                rb.linearVelocity = new Vector2(horizontal*speed, vertical*speed); //sets the velocity for that tick to the 2 values found above multiplied by speed
+                    rb.linearVelocity = new Vector2(horizontal*speed, vertical*speed); //sets the velocity for that tick to the 2 values found above multiplied by speed
 
-                if (horizontal > 0 && transform.localScale.x < 0 || horizontal < 0 && transform.localScale.x > 0) {
-                    flipX();
+                    if (horizontal > 0 && transform.localScale.x < 0 || horizontal < 0 && transform.localScale.x > 0) {
+                        flipX();
+                    }
                 }
             }
+        } else {
+            firstFrameDone = true;
         }
     }
 
