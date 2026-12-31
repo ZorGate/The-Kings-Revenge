@@ -1,39 +1,23 @@
 using System;
+using Unity.Cinemachine;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class LevelChange : MonoBehaviour
 {
-    public string scene;
-    public Transform playerTransform;
+    public Rigidbody2D playerRigidBody;
     public CapsuleCollider2D playerCollider;
-    public bool xExit;
-    public bool yExit;
-    public float exitPosX;
-    public float exitPosY;
-    public bool movDir;
-    public float enterX;
-    public float enterY;
+    public Collider2D targetCollider;
+    public int offsetX;
+    public int offsetY;
+    public Collider2D targetConfiner;
+    public CinemachineConfiner2D cinemachineConfiner;
 
-    public static bool movementDir;
-    public static float exitX;
-    public static float exitY;
-
-    void OnTriggerEnter2D(Collider2D other) {
-        if (other == playerCollider) {
-            movementDir = movDir;
-            if (xExit) {
-                exitX = enterX + playerTransform.position.x - exitPosX;
-                exitY = enterY;
-            }
-            if (yExit) {
-                exitY = enterY + playerTransform.position.y - exitPosY;
-                exitX = enterX;
-            }
-            SceneManager.LoadScene(scene);
-        } else {
+    void OnTriggerEnter2D(Collider2D trigger) {
+        if (trigger == playerCollider) {
+            playerRigidBody.MovePosition(new Vector2(targetCollider.transform.position.x + offsetX, targetCollider.transform.position.y + offsetY));
+            cinemachineConfiner.BoundingShape2D = targetConfiner;
         }
-        
     }
 }

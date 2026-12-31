@@ -17,29 +17,7 @@ public class PlayerController : MonoBehaviour {
     private bool firstFrameDone;
 
     void Start() {
-        if (LevelChange.exitX != 0) {
-            rb.MovePosition(new Vector2(LevelChange.exitX, 0));
-            /*if (LevelChange.movementDir) {
-                //animator.Play("Idle Front");
-                vertical = 1;
-                horizontal = 0;
-            } else {
-                //animator.Play("Idle Back");
-                vertical = -1;
-                horizontal = 0;
-            }*/
-        }
-        if (LevelChange.exitY != 0) {
-            Debug.Log("exit y value detected");
-            rb.MovePosition(new Vector2(0, LevelChange.exitY));
-            /*if (LevelChange.movementDir)
-            {
-                //same as levelchange.exitx ^^^ but remember to code this later
-            } else
-            {
-                //
-            }*/
-        }
+
         firstFrameDone = false;
     }
 
@@ -47,16 +25,16 @@ public class PlayerController : MonoBehaviour {
     {
         if (firstFrameDone) {
             if (!inAnimation) {
-                if (InputManager.Right) {
+                if (Input.GetKey(KeyCode.RightArrow)) {
                     horizontal = 1;
-                } else if (InputManager.Left) {
+                } else if (Input.GetKey(KeyCode.LeftArrow)) {
                     horizontal = -1;
                 } else {
                     horizontal = 0;
                 }
-                if (InputManager.Up) {
+                if (Input.GetKey(KeyCode.UpArrow)) {
                     vertical = 1;
-                } else if (InputManager.Down) {
+                } else if (Input.GetKey(KeyCode.DownArrow)) {
                     vertical = -1;
                 } else {
                     vertical = 0;

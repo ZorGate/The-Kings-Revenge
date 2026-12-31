@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Graveyard : MonoBehaviour
+public class WakeUp : MonoBehaviour
 {
 
     public PlayerController playerController;
@@ -14,8 +14,6 @@ public class Graveyard : MonoBehaviour
             firstTime = false;
             playerController.inAnimation = true;
             playerController.animator.Play("Wakeup");
-            LevelChange.exitX = 0;
-            LevelChange.exitY = 0;
             playerController.vertical = 0;
             playerController.horizontal = 0;
         }

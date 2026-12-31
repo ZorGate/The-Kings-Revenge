@@ -57,7 +57,7 @@ public class NameSelection : MonoBehaviour
                 if (index == 26) {
                     if (name.Length != 0) {
                         Debug.Log("length: " + name.Length);
-                        Graveyard.firstTime = true;
+                        WakeUp.firstTime = true;
                         SceneManager.LoadScene("Intro2");
                     }
                 } else {
