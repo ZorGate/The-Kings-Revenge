@@ -404,7 +404,7 @@ MonoBehaviour:
   boom: {fileID: 8300000, guid: 2729a645dd26ee145a9e20bb055a399b, type: 3}
   dialogueWrite: {fileID: 1589407577}
   dialogueManager: {fileID: 1096319389}
-  nextScene: Graveyard
+  nextScene: World
 --- !u!225 &1096319391
 CanvasGroup:
   m_ObjectHideFlags: 0

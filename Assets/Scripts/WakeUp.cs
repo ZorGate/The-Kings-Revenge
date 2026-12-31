@@ -22,7 +22,7 @@ public class WakeUp : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (((playerController.animator.GetCurrentAnimatorStateInfo(0).normalizedTime >= 1) && playerController.inAnimation) || Input.GetKey(KeyCode.X)) {
+        if (((playerController.animator.GetCurrentAnimatorStateInfo(0).normalizedTime >= 1) && playerController.inAnimation) || (Input.GetKey(KeyCode.X) && playerController.inAnimation)) {
             playerController.inAnimation = false;
             playerController.animator.Play("Idle Side");
         }
