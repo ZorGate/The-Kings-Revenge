@@ -47,16 +47,16 @@ public class PlayerController : MonoBehaviour {
     {
         if (firstFrameDone) {
             if (!inAnimation) {
-                if (InputManager.Right()) {
+                if (InputManager.Right) {
                     horizontal = 1;
-                } else if (InputManager.Left()) {
+                } else if (InputManager.Left) {
                     horizontal = -1;
                 } else {
                     horizontal = 0;
                 }
-                if (InputManager.Up()) {
+                if (InputManager.Up) {
                     vertical = 1;
-                } else if (InputManager.Down()) {
+                } else if (InputManager.Down) {
                     vertical = -1;
                 } else {
                     vertical = 0;

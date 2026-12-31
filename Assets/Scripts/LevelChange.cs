@@ -25,11 +25,11 @@ public class LevelChange : MonoBehaviour
             movementDir = movDir;
             if (xExit) {
                 exitX = enterX + playerTransform.position.x - exitPosX;
-                exitY = 0;
+                exitY = enterY;
             }
             if (yExit) {
                 exitY = enterY + playerTransform.position.y - exitPosY;
-                exitX = 0;
+                exitX = enterX;
             }
             SceneManager.LoadScene(scene);
         } else {
