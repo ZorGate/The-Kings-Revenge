@@ -23,7 +23,6 @@ public class WobblyText : MonoBehaviour
                 lastCoroutine = StartCoroutine(Shake());
             }
         } else if (coroutineRunning) {
-            Debug.Log("stopped coroutine");  
             StopCoroutine(lastCoroutine);
             coroutineRunning = false;
         }
